@@ -1,0 +1,46 @@
+{
+  "name": "create-clasp",
+  "version": "0.1.0",
+  "description": "CLI tool for setting up GAS projects with TypeScript",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "create-clasp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "keywords": [
+    "gas",
+    "google-apps-script",
+    "clasp",
+    "typescript",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@google/clasp": "^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@google/clasp": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "cac": "^6.7.14"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
