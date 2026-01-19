@@ -23,7 +23,8 @@ export function getPackageJson(projectName: string): string {
   "private": true,
   "scripts": {
     "build": "tsc",
-    "push": "tsc && clasp push"
+    "open": "clasp open",
+    "push": "NODE_OPTIONS=--openssl-legacy-provider tsc && clasp push"
   }
 }
 `;
